@@ -5,18 +5,18 @@
   * [Event Notifications](./Events-Tools#event-notifications)
   * [Event Settings](./Events-Tools#event-settings)
 * [[WvW Tools]]
-  * [WvW Tracker](./WvW-Tools#WvW-Tracker)
-  * [WvW Notifications](./WvW-Tools#WvW-Notifications)
-  * [WvW Settings](./WvW-Tools#WvW-Settings)
+  * [WvW Tracker](./WvW-Tools#wvwW-tracker)
+  * [WvW Notifications](./WvW-Tools#wvw-notifications)
+  * [WvW Settings](./WvW-Tools#wvw-settings)
 * [[Dungeon Tools]]
-  * [Dungeon Tracker](./Dungeon-Tools#Dungeon-Tracker)
-  * [Dungeon Timer](./Dungeon-Tools#Dungeon-Timer)
-  * [Dungeon Settings](./Dungeon-Tools#Dungeon-Settings)
+  * [Dungeon Tracker](./Dungeon-Tools#dungeon-tracker)
+  * [Dungeon Timer](./Dungeon-Tools#dungeon-timer)
+  * [Dungeon Settings](./Dungeon-Tools#dungeon-settings)
 * [[Commerce Tools]]
-  * [Trading Post Price Tracker](./Commerce-Tools#Trading-Post-Price-Tracker)
-  * [Trading Post Price Notifications](./Commerce-Tools#Trading-Post-Price-Notifications)
-  * [Trading Post Calculator](./Commerce-Tools#Trading-Post-Calculator)
-  * [Commerce Settings](./Commerce-Tools#Commerce-Settings)
+  * [Trading Post Price Tracker](./Commerce-Tools#trading-post-price-tracker)
+  * [Trading Post Price Notifications](./Commerce-Tools#trading-post-price-notifications)
+  * [Trading Post Calculator](./Commerce-Tools#trading-post-calculator)
+  * [Commerce Settings](./Commerce-Tools#commerce-settings)
 * [[Zone Completion Assistant]]
 * [[Tasks Tracker]]
 * [[Teamspeak Overlay]]
