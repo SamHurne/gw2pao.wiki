@@ -1,9 +1,9 @@
 * [[Setup and Installation]]
 * [[Startup and General Usage]]
 * [[Events Tools]]
-  * [Events Tracker](./Events-Tools#Events-Tracker)
-  * [Event Notifications](./Events-Tools#Event-Notifications)
-  * [Event Settings](./Events-Tools#Event-Settings)
+  * [Events Tracker](./Events-Tools#events-tracker)
+  * [Event Notifications](./Events-Tools#event-notifications)
+  * [Event Settings](./Events-Tools#event-settings)
 * [[WvW Tools]]
   * [WvW Tracker](./WvW-Tools#WvW-Tracker)
   * [WvW Notifications](./WvW-Tools#WvW-Notifications)
