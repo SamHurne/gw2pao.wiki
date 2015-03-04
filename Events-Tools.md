@@ -13,7 +13,7 @@ The Events Tracker is an overlay window for tracking world boss events. The worl
 * **Main Menu**: Clicking on the icon in the top-left corner of the window opens a menu with the following options:
   * Reset Hidden Events - Resets all hidden events that have been hidden via the right-click menu
   * Show Inactive Events - Shows/hides inactive events
-  * Show Completed Events - Shows/hides completed events
+  * Show Completed Events - _New for version 3.0_ - Shows/hides completed events
   * Close - Closes the Events Tracker
 
 ## Event Notifications
