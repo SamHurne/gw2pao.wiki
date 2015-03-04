@@ -14,13 +14,30 @@ The WvW Tracker is an overlay window that displays the state of all WvW objectiv
 
 * **Right-Click Menu**: Right-clicking on an objective in the list displays a menu with the following options and information:
   * Hide - Removes the objective from the WvW tracker list
-  * Copy Waypoint Code - 
+  * Copy Chat Code - Copies the chat-code for the objective that can then be pasted into the in-game chat
+  * Copy Under Attack Text - Copies text that indicates an objective is under attack. This can then be pasted into the in-game chat
+  * Copy Enemy Headed Towards Text - Copies text that indicates enemies are headed towards the objective. This can then be pasted into the in-game chat
+  * Copy Player Headed Towards Text - Copies text that indicates the player is headed towards the objective. This can then be pasted into the in-game chat
+  * Copy RI Timer Text - Copies text that indicates the RI timer value. This can then be pasted into the in-game chat.
 
 * **Main Menu**: Clicking on the icon in the top-left corner of the window opens a menu with the following options:
-  * Orientation - 
+  * Orientation - Provides a selection of the Vertical or Horizontal orientation
+  * Show Distances - Enables/Disables the display of distances for objectives
+  * Distance Units - Allows selection of the distance units
+  * Reset Hidden Objectives - Resets all objectives hidden via the right-click menu
+  * Show... - Provides configuration of what types of objectives are shown, such as Castles, Keeps, Towers, Camps, and Bloodlust objectives. Also provides configuration of showing/hiding objectives owned by a world color.
+  * Use Player's Map - When enabled, the tracker will automatically detects which map the player is located on and will display the WvW objectives for that map
+  * Override Map... - Allows the user to select a specific map to show in the list (instead of using the player's detected map)
+  * Close - Closes the WvW tracker window
 
 ## WvW Notifications
-Under construction
+WvW Notifications are notification pop-ups that appear (initially) at the right side of the screen when an objective in WvW has just been captured. By default, WvW Notifications are disabled.
+
+**Note: Be sure to select your home world from the list of worlds in the WvW Settings.**
+
+* **Positionable**: You can click and drag notifications to re-position where they appear. If more than one notification is triggered at once, they will stack vertically.
+
+* **Configurable**: Extensive configuration options for WvW Notifications are available in the WvW Settings.
 
 ## WvW Settings
 Under construction
