@@ -1,5 +1,8 @@
 * [[Setup and Installation]]
 * [[Startup and General Usage]]
+  * [Overlay Menu Icon](./Startup-and-General-Usage#overlay-menu-icon)
+  * [General Settings](./Startup-and-General-Usage#general-settings)
+  * [Hotkey Settings](./Startup-and-General-Usage#hotkey-settings)
 * [[Events Tools]]
   * [Events Tracker](./Events-Tools#events-tracker)
   * [Event Notifications](./Events-Tools#event-notifications)
