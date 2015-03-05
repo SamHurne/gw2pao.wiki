@@ -1,3 +1,5 @@
 Welcome to the gw2pao wiki!
 
-### Under Construction
+Here you can find detailed information about how to use the application.
+
+[[include:_Sidebar]]
