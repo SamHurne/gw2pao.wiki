@@ -30,5 +30,15 @@ _New for version 3.0_, Hotkeys can be enabled and configured via the Hotkey Sett
 The following Hotkeys are available:
 * **Toggle All Windows**: Toggles visiblity of all windows, except the Overlay Menu Icon. Note that this does not close the windows. It only shows/hides the open windows.
 * **Toggle Events Tracker**: Opens/closes the Events Tracker
-* **Toggle Events Tracker**: Opens/closes the Events Tracker
-* **Toggle Events Tracker**: Opens/closes the Events Tracker
+* **Toggle Dungeons Tracker**: Opens/closes the Dungeons Tracker
+* **Toggle Dungeon Timer**: Opens/closes the Dungeon Timer
+* **Toggle Price Tracker**: Opens/closes the Price Tracker
+* **Toggle WvW Tracker**: Opens/closes the WvW Tracker
+* **Toggle Zone Completion Assistant**: Opens/closes the Zone Completion Assistant
+* **Toggle Teamspeak Overlay**: Opens/closes the Teamspeak Overlay
+* **Toggle Tasks Tracker**: Opens/closes the Tasks Tracker
+* **Toggle Web Browser**: Opens/closes the Web Browser, if included. When running the No Browser version of the application, this hotkey has no effect.
+* **Toggle Non-Interactive Windows**: Enables/Disables the Non-Interactive Windows option
+* **Toggle Notification Window Borders**: Enables/Disables Notification Window Borders option
+* **Toggle Auto-Fade Window Borders**: Enable/Disables the Auto-Fade Window Borders option
+* **Toggle Overlay Menu Icon**: Enable/Disables display of the Overlay Menu Icon
