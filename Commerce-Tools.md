@@ -46,3 +46,8 @@ In addition to the list of monitored items, the Commerce Settings includes the f
 * **Sell Listing Price Notificaionts**: Enables/Disables all Sell Listing price notifications
 * **Redisplay Notifications Interval**: Sets the amount of time that a notification is again displayed, in minutes. After a price notification is shown for the first time, it will be repeatedly shown, according to this interval, as long as the price remains within the configured notification limits.
 * **Notifications Duration**: The amount of time that a notification is shown can be set here. The value indicates the duration of notifications in seconds.
+
+### Items Database
+In order to reduce the amount of network traffic required for the price notifications, the full items database is included with the application. This allows for faster item searching when entering information for a new price notification. Since items are often added to the game, an additional tool is available to allow you to rebuild your items database, allowing you to update your application to include the most recent list of items that have been added to the game.
+
+To rebuild your items database, simply click the 'Rebuild Item Names Database' button in the Commerce Settings. The rebuild will immediately begin, and can be cancelled at any time. The updated database is only applied if the rebuild fully completes.
