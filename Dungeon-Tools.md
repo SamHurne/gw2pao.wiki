@@ -32,4 +32,13 @@ _New for version 3.0_, the Dungeon Timer is a tool that is designed to help time
 * **Best Time**: When running a dungeon, the Dungeon Timer will display the past best time for that dungeon path just above the primary timer value.
 
 ## Dungeon Settings
-Under construction
+Detailed Dungeon Settings are located within the Settings window and allow additional customization of the Dungeons Tracker and Timer.
+
+* **Dungeon Timer Settings**
+  * Auto-Start - Enables/Disables automatic start of the dungeons timer when the player starts a dungeon. This is enabled by default.
+  * Auto-Stop - Enables/Disables automatic pause of the dungeons timer when the player completes a dungeon path. This is enabled by default.
+
+* **Dungeons Tracker Settings**
+  * Auto-Detect Completion - Enables/Disables the completion auto-detection feature. This is enabled by default.
+
+* **Best Times**: A list of best dungeon-completion times are displayed in this box on a per-path basis. Best-completion times can be reset either all-together using the Reset All button, or on a per-path basis using each individual Reset button.
