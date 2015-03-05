@@ -40,4 +40,22 @@ WvW Notifications are notification pop-ups that appear (initially) at the right 
 * **Configurable**: Extensive configuration options for WvW Notifications are available in the WvW Settings.
 
 ## WvW Settings
-Under construction
+Settings for the WvW Tracker and Notifications are available in this tab of the Settings window.
+
+* **World Selection**: Displays and allows selection of the world to treat as the "Home World" for the player.
+* **WvW Notifications**: Enables/Disables WvW notifications as a whole
+* **Notifications Duration**: The amount of time that a notification is shown can be set here. The value indicates the duration of notifications in seconds.
+* Additional, detailed settings for notifications includes the following:
+  * When Home World Takes Objective - Enables notifications of when the home world captures an objective
+  * When Home World Loses Objectived - Enables notifications of when the home world loses an objective
+  * When Other World Takes Other World's Objectives - Enables notifications of when a world other than the home world takes another world's objective (again, other than the home world).
+  * Blue Borderlands - Enables notifications for objectives on the Blue Borderlands map
+  * Green Borderlands - Enables notifications for objectives on the Green Borderlands map
+  * Red Borderlands - Enables notifications for objectives on the Red Borderlands map
+  * Eternal Battlegrounds - Enables notifications for objectives on the Eternal Battlegrounds map
+  * Castles - Enables notifications for Castle objectives
+  * Keeps - Enables notifications for Keep objectives
+  * Towers - Enables notifications for Tower objectives
+  * Camps - Enables notifications for Camp objectives
+  * Bloodlust Objectives - Enables notifications for Bloodlust Objectives
+* **Automatically open and close tracker when entering/exiting WvW**: When enabled, the WvW Tracker will automatically be opened/closed when entering/exiting WvW.
