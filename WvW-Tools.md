@@ -45,7 +45,7 @@ Settings for the WvW Tracker and Notifications are available in this tab of the 
 * **World Selection**: Displays and allows selection of the world to treat as the "Home World" for the player.
 * **WvW Notifications**: Enables/Disables WvW notifications as a whole
 * **Notifications Duration**: The amount of time that a notification is shown can be set here. The value indicates the duration of notifications in seconds.
-* Additional, detailed settings for notifications includes the following:
+* Additional, detailed settings for notifications include the following:
   * When Home World Takes Objective - Enables notifications of when the home world captures an objective
   * When Home World Loses Objectived - Enables notifications of when the home world loses an objective
   * When Other World Takes Other World's Objectives - Enables notifications of when a world other than the home world takes another world's objective (again, other than the home world).
