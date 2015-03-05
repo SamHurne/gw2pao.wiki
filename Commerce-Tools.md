@@ -33,4 +33,16 @@ The Trading Post Calculator is an overlay window for calculating profit margins,
 * **Break Even Prices**: Mousing-over the "Buy Price" or "Sell Price" shows the value required to break-even. As an example, If a Buy Price of 10 silver, 5 copper is entered, the Sell Price tooltip will show a break-even value of 11 silver, 82 copper.
 
 ## Commerce Settings
-Under construction
+The Commerce Settings are located within the Settings window and allow customization of items monitored for the Price Tracker and Price Notifications.
+
+Items are added by entering their name in the Item Name entry box and then clicking the Add button. When added, the item will be displayed in the list of items. Selecting an item in the list displays additional details for the item, including it's Icon, Name, and Current Buy Order and Sale Listing. From each item panel, the notification 
+thresholds can be set for as follows:
+  * Upper - When an Upper threshold is enabled, if the price (Buy Order or Sell Listing) is equal to or less than this value, a notification will be shown
+  * Lower - When a Lower threshold is enabled, if the price (Buy Order or Sell Listing) is equal to or greater than this value, a notification will be shown.
+If both the Upper and Lower thresholds for a Buy Order or Sell Listing is enabled, then both will apply, meaning a notification will only be shown if the value falls equal to or between the upper and lower values.
+
+In addition to the list of monitored items, the Commerce Settings includes the following options:
+* **Buy Order Price Notifications**: Enables/Disables all Buy Order price notifications
+* **Sell Listing Price Notificaionts**: Enables/Disables all Sell Listing price notifications
+* **Redisplay Notifications Interval**: Sets the amount of time that a notification is again displayed, in minutes. After a price notification is shown for the first time, it will be repeatedly shown, according to this interval, as long as the price remains within the configured notification limits.
+* **Notifications Duration**: The amount of time that a notification is shown can be set here. The value indicates the duration of notifications in seconds.
