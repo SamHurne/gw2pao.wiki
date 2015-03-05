@@ -12,6 +12,11 @@ Every overlay window includes a menu that can be accessed by clicking on the ima
 
 Most of the overlay windows are resizable, and if too small to display all of the content, include a small scrollbar for scrolling through the information. In order to resize windows in the horizontal direction, there is a hidden anchor located in the bottom-right corner of the overlay windows. Additionally, you can collapse each of the windows using the collapse button near the top-right corner of the window.
 
+### Overlay Menu Icon
+The Overlay Menu Icon is a small yellow icon that allows you to access the program's main menu without having to access the system tray. This icon can be moved by holding Ctrl and Click-Dragging the icon.
+
+As a shortcut to enable/disable Non-Interactive Windows, you can right-click the icon. When the Non-Interactive feature is enabled, the icon will appear in full color. When disabled, the icon will appear in yellow.
+
 ## General Settings
 _New for version 3.0_, Settings for the application are opened by selecting 'Settings' in the main menu of the application.
 
