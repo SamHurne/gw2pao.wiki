@@ -1,21 +1,42 @@
 ## Startup
 When started, the Overlay Menu Icon will load and (if running for the first time) a notification should appear indicating that the program is running.
 
-Clicking on either the Ovlery Menu Icon or the Tray Icon will display the main menu for the application.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/general/startup.png"/>
+</p>
+
+Clicking on either the Overlay Menu Icon or the Tray Icon will display the main menu for the application.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/general/tray.png"/>
+</p>
 
 **Note: Guild Wars 2 _must_ be configured for _Windowed Fullscreen_ or _Windowed_ mode in order for the application to properly sit on top of the game. This tool does not work if you run the game in Fullscreen mode.**
+
 
 ## Usage
 Each overlay tool is designed to sit on top of the GW2 game, but is not restricted to one spot on the screen. Like any other window, you are free to move them to any location on the screen. This also counts for pop-up notifications. If you wish to have notifications appear in a different spot on your screen, just click and drag them and they will then appear in the new location.
 
 Every overlay window includes a menu that can be accessed by clicking on the image/icon in the top-left corner of the window. These menus allow you to configure and control each tool, such as controlling whether or not to show inactive events, what orientation to use, what distance units to use, and more.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/general/tool_window.png" />
+</p>
+
 Most of the overlay windows are resizable, and if too small to display all of the content, include a small scrollbar for scrolling through the information. In order to resize windows in the horizontal direction, there is a hidden anchor located in the bottom-right corner of the overlay windows. Additionally, you can collapse each of the windows using the collapse button near the top-right corner of the window.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/general/collapse.png" />
+</p>
 
 ### Overlay Menu Icon
 The Overlay Menu Icon is a small yellow icon that allows you to access the program's main menu without having to access the system tray. This icon can be moved by holding Ctrl and Click-Dragging the icon.
 
 As a shortcut to enable/disable Non-Interactive Windows, you can right-click the icon. When the Non-Interactive feature is enabled, the icon will appear in full color. When disabled, the icon will appear in yellow.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/general/non_interactive.png" />
+</p>
 
 ## General Settings
 _New for version 3.0_, Settings for the application are opened by selecting 'Settings' in the main menu of the application.
