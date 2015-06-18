@@ -24,4 +24,3 @@
 * [[Tasks Tracker]]
 * [[Teamspeak Overlay]]
 * [[Web Browser]]
-* [[FAQ]]
