@@ -39,19 +39,19 @@ As a shortcut to enable/disable Non-Interactive Windows, you can right-click the
 </p>
 
 ## General Settings
-_New for version 3.0_, Settings for the application are opened by selecting 'Settings' in the main menu of the application.
+Settings for the application are opened by selecting 'Settings' in the main menu of the application.
 
 The general application settings include the following:
 * **Show Notification Borders** - Shows/Hides borders that indicate where notifications will appear. You can use this option to re-position where the notifications will appear even if none are visible.
-* **Auto-Fade Window Borders** - _New for version 3.0_, when enabled, the title bar and border of overlay windows will fade way unless the mouse is position over-top of the window.
+* **Auto-Fade Window Borders** - When enabled, the title bar and border of overlay windows will fade way unless the mouse is position over-top of the window.
 * **Non-Interactive Windows** - When enabled, all overlay windows are entirely non-interactive, meaning they will not receive any clicks, scrolls, or any input. This allows the overlay to get completely out of the way of your control of the game.
 * **Overlay Menu Icon** - Enables/disables the display of the Overlay Menu Icon.
-* **Auto-Hide Overlay Menu Icon when GW2 is not running** - _New for version 3.0_, when enabled, the Overlay Menu Icon will automatically hide unless GW2 is running.
+* **Auto-Hide Overlay Menu Icon when GW2 is not running** - When enabled, the Overlay Menu Icon will automatically hide unless GW2 is running.
 * **Check for Updates at Startup** - When enabled, the application will automatically check for updates when starting up. When a new version is available, the tool will notify you with a popup window that includes a link to the website. This will not automatically update the program. You will still have to visit the main webpage to download and install the latest version of the application.
-* **Language** - _New for version 3.0_, here you can select the language used. Options include English, French, German, and Spanish.
+* **Language** - Here you can select the language used. Options include English, French, German, and Spanish.
 
 ## Hotkey Settings
-_New for version 3.0_, Hotkeys can be enabled and configured via the Hotkey Settings in the Settings window. Hotkeys are added by clicking in a text-box and then pressing any combination of keys. If the key combination entered is invalid or unavailable, a message will appear indicating it as such. Hotkeys can be removed by pressing the Backspace or Delete keys.
+Hotkeys can be enabled and configured via the Hotkey Settings in the Settings window. Hotkeys are added by clicking in a text-box and then pressing any combination of keys. If the key combination entered is invalid or unavailable, a message will appear indicating it as such. Hotkeys can be removed by pressing the Backspace or Delete keys.
 
 The following Hotkeys are available:
 * **Toggle All Windows**: Toggles visiblity of all windows, except the Overlay Menu Icon. Note that this does not close the windows. It only shows/hides the open windows.
