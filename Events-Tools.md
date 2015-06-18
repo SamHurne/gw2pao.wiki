@@ -3,8 +3,6 @@ The Events Tracker is an overlay window for tracking world boss events. The worl
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/tracker_warmup.png"/>
-  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/tracker_menu.png"/>
-  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/right-click.png"/>
 </p>
 
 * **Daily Treasure Tracking**:
