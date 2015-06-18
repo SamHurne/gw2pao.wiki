@@ -1,6 +1,12 @@
 ## Events Tracker
 The Events Tracker is an overlay window for tracking world boss events. The world boss events are listed according to their next active time. When an event is active, its name and timer will appear in green. When an event is in warm-up and will soon be active, its name and timer will appear in yellow.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/tracker_warmup.png"/>
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/tracker_menu.png"/>
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/right-click.png"/>
+</p>
+
 * **Daily Treasure Tracking**:
   * You can keep track of which events have been completed in the current day by clicking on the grayed-out treasure icon located just to the right of the event's name. These icons will automatically reset with the server-reset time of midnight UTC.
   * _New for version 3.0:_ Automatic daily completion detection can be enabled in the Event Settings. When enabled, if you are positioned in the area of a world boss event when the timer shows it as Active (green), the event will automatically be marked as completed for the day.
@@ -18,6 +24,10 @@ The Events Tracker is an overlay window for tracking world boss events. The worl
 
 ## Event Notifications
 Event Notifications are notification pop-ups that appear (initially) near the system tray when a world event is about to start. By default, notifications are triggered 1 minute before a world event begins (its 'Active Time'), but this can be customized in the Event Settings. Event notifications can be enabled/disabled in the main menu of the application. By default, notifications are enabled.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamHurne/gw2pao/gh-pages/img/guides/events/notification.png"/>
+</p>
 
 * **Positionable**: You can click-drag notifications to re-position where they appear. If more than one notification is triggered at once, they will stack vertically.
 
