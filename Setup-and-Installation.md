@@ -1,3 +1,3 @@
 Installation is not required, but an optional installer is available with each release. To use the installer, simply download, run, and follow the instructions. The installer will walk you through installation of the program. If you would like to install the tool without the Web Browser feature, be sure to deselect the Browser feature in the installation feature-selection step.
 
-Note that [.NET 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653) or higher is required to run the application (included as part of Windows 8 and higher).
+Note that [.NET 4.5.2](https://www.microsoft.com/en-us/download/details.aspx?id=42643) or higher is required to run the application (included as part of Windows 8 and higher).
