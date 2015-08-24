@@ -3,7 +3,7 @@ The Dungeon Tracker is a simple overlay window for tracking daily dungeon comple
 
 * **Daily Path Tracking**: You can keep track of which dungeon paths have completed in the current day by clicking on the path located just to the right of the dungeon's name. These icons will automatically reset with the server-reset time of midnight UTC.
 
-* **Completion Auto-Detection**: _New for version 3.0_ - If enabled in the Dungeon Settings, daily completion of dungeons will automatically be marked when completing a dungeon path. This is done using positional tracking within each dungeon path. The Dungeon Tracker will highlight the dungeon name & path that it has detected as being in-progress.
+* **Completion Auto-Detection**: If enabled in the Dungeon Settings, daily completion of dungeons will automatically be marked when completing a dungeon path. This is done using positional tracking within each dungeon path. The Dungeon Tracker will highlight the dungeon name & path that it has detected as being in-progress.
 
 * **Path ToolTip**: Positioning the mouse on top of a path in the list displays some basic information about the path, including:
   * Alternate Name
@@ -23,7 +23,7 @@ The Dungeon Tracker is a simple overlay window for tracking daily dungeon comple
 
 
 ## Dungeon Timer
-_New for version 3.0_, the Dungeon Timer is a tool that is designed to help time your dungeon runs. While not designed to be a timer for "official" speed runs, it can be used for practice or as a tool to challenge yourself. Alternatively, you can use the timer to time anything else. The Dungeon Timer is fully resizable so that you can make it as big or as small as you would like.
+The Dungeon Timer is a tool that is designed to help time your dungeon runs. While not designed to be a timer for "official" speed runs, it can be used for practice or as a tool to challenge yourself. Alternatively, you can use the timer to time anything else. The Dungeon Timer is fully resizable so that you can make it as big or as small as you would like.
 
 * The Dungeon Timer includes 3 simple buttons: Start, Pause, and Stop. Stop will reset the displayed dungeon time.
 
