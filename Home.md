@@ -28,3 +28,4 @@ Here you can find detailed information about how to use the application.
 * [[Tasks Tracker]]
 * [[Teamspeak Overlay]]
 * [[Web Browser]]
+* [[How to Build]]
