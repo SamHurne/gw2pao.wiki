@@ -1,5 +1,5 @@
 ## Trading Post Price Tracker
-_New for version 3.0_, the Price Tracker is an overlay window that displays up-to-date highest Buy Order and lowest Sale Listing prices for any number of items. 
+The Price Tracker is an overlay window that displays up-to-date highest Buy Order and lowest Sale Listing prices for any number of items. 
 
 * **Live Prices**: Retrieved via the official GW2 API, the highest Buy Order and lowest Sale Listing is displayed for each item added from the Commerce Settings.
 
@@ -43,7 +43,7 @@ If both the Upper and Lower thresholds for a Buy Order or Sell Listing is enable
 
 In addition to the list of monitored items, the Commerce Settings includes the following options:
 * **Buy Order Price Notifications**: Enables/Disables all Buy Order price notifications
-* **Sell Listing Price Notificaionts**: Enables/Disables all Sell Listing price notifications
+* **Sell Listing Price Notifications**: Enables/Disables all Sell Listing price notifications
 * **Redisplay Notifications Interval**: Sets the amount of time that a notification is again displayed, in minutes. After a price notification is shown for the first time, it will be repeatedly shown, according to this interval, as long as the price remains within the configured notification limits.
 * **Notifications Duration**: The amount of time that a notification is shown can be set here. The value indicates the duration of notifications in seconds.
 
