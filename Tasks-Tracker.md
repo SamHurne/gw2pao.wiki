@@ -1,4 +1,4 @@
-_New for version 3.0_, the Tasks Tracker is a tool for keeping track of your own personal in-game tasks. Tasks can include anything from daily crafting to gathering nodes, and include customization of icon, name, description, daily reset, and location. Tasks are stored in xml format and can be exported or loaded in order to share with others.
+The Tasks Tracker is a tool for keeping track of your own personal in-game tasks. Tasks can include anything from daily crafting to gathering nodes, and include customization of icon, name, description, daily reset, and location. Tasks are stored in xml format and can be exported or loaded in order to share with others.
 
 * **Task ToolTip**: The tooltip of each task will display the following information, depending on how that task is configured:
   * Description Text - Displayed for player tasks that have a description
