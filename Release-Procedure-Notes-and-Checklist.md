@@ -124,3 +124,4 @@ The following checklist consists of my basic notes with procedures and reminders
    - Verify Logging on/off and generation of logs
    - Verify Help link in menu
    - Verify ability to move the Overlay Menu Icon
+   - Verify basic open/close of application with several overlay utilities open
