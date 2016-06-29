@@ -1,6 +1,6 @@
 ## Release Procedure Checklist
-The following checklist consists of my basic notes with procedures and reminders of steps and actions to take when generating a new release of the GW2 Personal Assistant Overlay. This checklist is meant to serve as a guide and reminder of what's involved to generate a release of the overlay.
-TODO: This is way too involved of a release process... automate this/make it simpler to make a release build.
+The following checklist consists of my basic notes with procedures and reminders of steps and actions to take when generating a new release of the GW2 Personal Assistant Overlay. This checklist is meant to serve as a guide and reminder of what's involved to generate a release of the overlay.  
+**TODO:** This is way too involved of a release process... automate this/make it simpler to make a release build.
 
 - [ ] Ensure all changes are committed
 - [ ] Update Item Names database for each language, commit to source control
