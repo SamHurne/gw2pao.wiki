@@ -6,11 +6,12 @@ The WvW Tracker is an overlay window that displays the state of all WvW objectiv
 * **Orientation**: The WvW Tracker can be displayed in both Horizontal or Vertical orientations. This is selectable via the main menu of the tracker window.
 
 * **Time-Distance Tracking**: Optionally displayed with each objective is a distance value. This value can be turned off or customized to use the following units:
-  * Feet - Distance of the character from the objective in feet (_New for version 3.0_)
-  * Meters - Distance of the character from the objective in meters (_New for version 3.0_)
+
+  * Feet - Distance of the character from the objective in feet
+  * Meters - Distance of the character from the objective in meters
   * Time-Distance - Estimated amount of time it would take to run to the objective from the player's current position. Note that Time-Distance values are calculated using direct-line distances, and as such, may not be entirely accurate depending on the path the user takes to reach the objective.
 
-* **RI Tracking**: The current RI timer is displayed for each objective. For information about RI see the GW2 Wiki.
+* **RI Tracking**: The current RI ([Righteous Indignation](https://wiki.guildwars2.com/wiki/Righteous_Indignation)) timer is displayed for each objective.
 
 * **Right-Click Menu**: Right-clicking on an objective in the list displays a menu with the following options and information:
   * Hide - Removes the objective from the WvW tracker list
